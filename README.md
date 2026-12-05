@@ -32,10 +32,6 @@ This project delivers a comprehensive data pipeline analyzing C-end traffic acro
 ![Heatmap](pic/4_各市县全年客流热力图.png)
 *发现：热力图直观展示了高价值区域（深红色）的集中度。建议：根据热力峰值动态调配服务资源，提前布局旺季的接待能力。*
 
-### Insight 2: Temporal Traffic Anomalies (时空流量异常)
-![Heatmap](pic/4_各市县全年客流热力图.png)
-*The heatmap reveals distinct seasonal fluctuations (dual-peak pattern in Q1 and Q4). Recommendation: Dynamically allocate service resources and launch targeted off-season promotions to smooth the traffic curve.*
-
 ## 🚀 5. How to Run
 1. Clone this repository.
 2. Install dependencies: `pip install pandas matplotlib seaborn`
